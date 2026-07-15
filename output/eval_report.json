@@ -1,0 +1,4956 @@
+{
+    "ticket_analysis": [
+        {
+            "ticket_id": "TKT-10000",
+            "company": "Massive Dynamic",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10001",
+            "company": "Initech",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10002",
+            "company": "Gavin Belson Co",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10003",
+            "company": "Cyberdyne Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10004",
+            "company": "Acme Corp",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10005",
+            "company": "Cybertronics Ltd",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10006",
+            "company": "Rekall Industries",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10007",
+            "company": "Nakatomi Trading",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10008",
+            "company": "Cascade Data",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10009",
+            "company": "Cybertronics Ltd",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10010",
+            "company": "Solaris Data",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10011",
+            "company": "Rekall Industries",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10012",
+            "company": "Raviga Capital Tech",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10013",
+            "company": "Soylent Corp",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10014",
+            "company": "Massive Dynamic",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10015",
+            "company": "Stark Innovations",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10016",
+            "company": "Belbury Group",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10017",
+            "company": "Oceanic Holdings",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10018",
+            "company": "Stark Innovations",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10019",
+            "company": "Massive Dynamic",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10020",
+            "company": "Wayne Enterprises",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10021",
+            "company": "Acme Corp",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10022",
+            "company": "Apex Dynamics",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10023",
+            "company": "Stark Innovations",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10024",
+            "company": "Globex Industries",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10025",
+            "company": "Aviato Systems",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10026",
+            "company": "Horizon Tech",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10027",
+            "company": "Cascade Data",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10028",
+            "company": "Crestline Consulting",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10029",
+            "company": "Belbury Group",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10030",
+            "company": "Dharma Systems",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10031",
+            "company": "Pellucid Analytics",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10032",
+            "company": "Summit Solutions",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10033",
+            "company": "Endframe Analytics",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10034",
+            "company": "Bluth Company",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10035",
+            "company": "Belbury Group",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10036",
+            "company": "Nexus Data",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10037",
+            "company": "Cyberdyne Systems",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10038",
+            "company": "Umbrella Technologies",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10039",
+            "company": "Aviato Systems",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10040",
+            "company": "Pinnacle Systems",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10041",
+            "company": "Nexus Data",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10042",
+            "company": "Weyland Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10043",
+            "company": "Apex Dynamics",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10044",
+            "company": "Altair Industries",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10045",
+            "company": "Horizon Tech",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10046",
+            "company": "Cybertronics Ltd",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10047",
+            "company": "Bluth Company",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10048",
+            "company": "Tyrell Corp",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10049",
+            "company": "Altair Industries",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10050",
+            "company": "Tyrell Corp",
+            "product": "WorkflowEngine",
+            "priority": "P1",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10051",
+            "company": "Dunder Mifflin Tech",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10052",
+            "company": "Zymurgy Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10053",
+            "company": "Crestline Consulting",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10054",
+            "company": "Hadley Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10055",
+            "company": "Belbury Group",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10056",
+            "company": "Endframe Analytics",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10057",
+            "company": "Summit Solutions",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10058",
+            "company": "Dunder Mifflin Tech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10059",
+            "company": "Polaris Group",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10060",
+            "company": "Massive Dynamic",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10061",
+            "company": "Solaris Data",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10062",
+            "company": "Stratos Inc",
+            "product": "AnalyticsHub",
+            "priority": "P1",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10063",
+            "company": "Rekall Industries",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10064",
+            "company": "Hadley Industries",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10065",
+            "company": "Nexus Data",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10066",
+            "company": "Apex Dynamics",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10067",
+            "company": "Vortex Technologies",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10068",
+            "company": "Umbrella Technologies",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10069",
+            "company": "Oscorp Solutions",
+            "product": "WorkflowEngine",
+            "priority": "P1",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10070",
+            "company": "Praxis Corp",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10071",
+            "company": "Oscorp Solutions",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10072",
+            "company": "Zymurgy Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10073",
+            "company": "Omni Consumer Products",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10074",
+            "company": "Endframe Analytics",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10075",
+            "company": "Stark Innovations",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10076",
+            "company": "Cascade Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10077",
+            "company": "Vertex Solutions",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10078",
+            "company": "Los Pollos Tech",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10079",
+            "company": "Crestline Consulting",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10080",
+            "company": "Nexus Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10081",
+            "company": "Raviga Capital Tech",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10082",
+            "company": "Orion Systems",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10083",
+            "company": "Horizon Tech",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10084",
+            "company": "Belbury Group",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10085",
+            "company": "Meridian Analytics",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10086",
+            "company": "Vehement Capital",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10087",
+            "company": "Aviato Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10088",
+            "company": "Praxis Corp",
+            "product": "WorkflowEngine",
+            "priority": "P1",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10089",
+            "company": "Wayne Enterprises",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10090",
+            "company": "Hadley Industries",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10091",
+            "company": "Cyberdyne Systems",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10092",
+            "company": "Crestline Consulting",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10093",
+            "company": "Vertex Solutions",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10094",
+            "company": "Horizon Tech",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10095",
+            "company": "Tyrell Corp",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10096",
+            "company": "Dunder Mifflin Tech",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10097",
+            "company": "Orion Systems",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10098",
+            "company": "Aviato Systems",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10099",
+            "company": "Polaris Group",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10100",
+            "company": "Rekall Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10101",
+            "company": "Vandelay Industries",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10102",
+            "company": "Stratos Inc",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10103",
+            "company": "Wayne Enterprises",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10104",
+            "company": "Cascade Data",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10105",
+            "company": "Pied Piper Inc",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10106",
+            "company": "Initech",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10107",
+            "company": "Polaris Group",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10108",
+            "company": "Oceanic Holdings",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10109",
+            "company": "Los Pollos Tech",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10110",
+            "company": "Dunder Mifflin Tech",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10111",
+            "company": "Aviato Systems",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10112",
+            "company": "Pinnacle Systems",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10113",
+            "company": "Rekall Industries",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10114",
+            "company": "Hadley Industries",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10115",
+            "company": "Tyrell Corp",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10116",
+            "company": "Acme Corp",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10117",
+            "company": "Vortex Technologies",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10118",
+            "company": "Oscorp Solutions",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10119",
+            "company": "Stratos Inc",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10120",
+            "company": "Pinnacle Systems",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10121",
+            "company": "Gavin Belson Co",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10122",
+            "company": "Hadley Industries",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10123",
+            "company": "Orion Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10124",
+            "company": "Crestline Consulting",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10125",
+            "company": "Nexus Data",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10126",
+            "company": "Cyberdyne Systems",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10127",
+            "company": "Raviga Capital Tech",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10128",
+            "company": "Dharma Systems",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10129",
+            "company": "Orion Systems",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10130",
+            "company": "Zymurgy Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10131",
+            "company": "Globex Industries",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10132",
+            "company": "Altair Industries",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10133",
+            "company": "Prestige Worldwide",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10134",
+            "company": "Praxis Corp",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10135",
+            "company": "Vehement Capital",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10136",
+            "company": "Raviga Capital Tech",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10137",
+            "company": "Vertex Solutions",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10138",
+            "company": "Aviato Systems",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10139",
+            "company": "Prestige Worldwide",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10140",
+            "company": "Endframe Analytics",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10141",
+            "company": "Belbury Group",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10142",
+            "company": "Summit Solutions",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10143",
+            "company": "Vandelay Industries",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10144",
+            "company": "Tyrell Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10145",
+            "company": "Polaris Group",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10146",
+            "company": "Dharma Systems",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10147",
+            "company": "Praxis Corp",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10148",
+            "company": "Cyberdyne Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10149",
+            "company": "Vortex Technologies",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10150",
+            "company": "Altair Industries",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10151",
+            "company": "Stratos Inc",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10152",
+            "company": "Dunder Mifflin Tech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10153",
+            "company": "Cascade Data",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10154",
+            "company": "Prestige Worldwide",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10155",
+            "company": "Aviato Systems",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10156",
+            "company": "Massive Dynamic",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10157",
+            "company": "Hooli Corp",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10158",
+            "company": "Stratos Inc",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10159",
+            "company": "Dharma Systems",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10160",
+            "company": "Pied Piper Inc",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10161",
+            "company": "Vertex Solutions",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10162",
+            "company": "Altair Industries",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10163",
+            "company": "Weyland Corp",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10164",
+            "company": "Nakatomi Trading",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10165",
+            "company": "Umbrella Technologies",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10166",
+            "company": "Vehement Capital",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10167",
+            "company": "Cyberdyne Systems",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10168",
+            "company": "Hooli Corp",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10169",
+            "company": "Apex Dynamics",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10170",
+            "company": "Weyland Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10171",
+            "company": "Cyberdyne Systems",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10172",
+            "company": "Orion Systems",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10173",
+            "company": "Pellucid Analytics",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10174",
+            "company": "Pied Piper Inc",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10175",
+            "company": "Soylent Corp",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10176",
+            "company": "Stratos Inc",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10177",
+            "company": "Altair Industries",
+            "product": "DataBridge Pro",
+            "priority": "P1",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10178",
+            "company": "Hadley Industries",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10179",
+            "company": "Apex Dynamics",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10180",
+            "company": "Vehement Capital",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10181",
+            "company": "Vortex Technologies",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10182",
+            "company": "Dharma Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10183",
+            "company": "Polaris Group",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10184",
+            "company": "Wayne Enterprises",
+            "product": "DataBridge Pro",
+            "priority": "P1",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10185",
+            "company": "Altair Industries",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10186",
+            "company": "Apex Dynamics",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10187",
+            "company": "Wayne Enterprises",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10188",
+            "company": "Summit Solutions",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10189",
+            "company": "Altair Industries",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10190",
+            "company": "Hooli Corp",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10191",
+            "company": "Omni Consumer Products",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10192",
+            "company": "Cascade Data",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10193",
+            "company": "Summit Solutions",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10194",
+            "company": "Cyberdyne Systems",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10195",
+            "company": "Solaris Data",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10196",
+            "company": "Los Pollos Tech",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10197",
+            "company": "Hadley Industries",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10198",
+            "company": "Prestige Worldwide",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10199",
+            "company": "Nakatomi Trading",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10200",
+            "company": "Globex Industries",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10201",
+            "company": "Hadley Industries",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10202",
+            "company": "Endframe Analytics",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10203",
+            "company": "Vertex Solutions",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10204",
+            "company": "Globex Industries",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10205",
+            "company": "Prestige Worldwide",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10206",
+            "company": "Cybertronics Ltd",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10207",
+            "company": "Oceanic Holdings",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10208",
+            "company": "Aviato Systems",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10209",
+            "company": "Polaris Group",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10210",
+            "company": "Rekall Industries",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10211",
+            "company": "Horizon Tech",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10212",
+            "company": "Cascade Data",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10213",
+            "company": "Omni Consumer Products",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10214",
+            "company": "Polaris Group",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10215",
+            "company": "Solaris Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10216",
+            "company": "Oscorp Solutions",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10217",
+            "company": "Nexus Data",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10218",
+            "company": "Nexus Data",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10219",
+            "company": "Horizon Tech",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10220",
+            "company": "Weyland Corp",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10221",
+            "company": "Cybertronics Ltd",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10222",
+            "company": "Globex Industries",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10223",
+            "company": "Polaris Group",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10224",
+            "company": "Zymurgy Systems",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10225",
+            "company": "Solaris Data",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10226",
+            "company": "Pied Piper Inc",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10227",
+            "company": "Globex Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10228",
+            "company": "Belbury Group",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10229",
+            "company": "Rekall Industries",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10230",
+            "company": "Horizon Tech",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10231",
+            "company": "Pellucid Analytics",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10232",
+            "company": "Cascade Data",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10233",
+            "company": "Zymurgy Systems",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10234",
+            "company": "Oscorp Solutions",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10235",
+            "company": "Tyrell Corp",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10236",
+            "company": "Umbrella Technologies",
+            "product": "CloudSync",
+            "priority": "P1",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10237",
+            "company": "Stratos Inc",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10238",
+            "company": "Soylent Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10239",
+            "company": "Weyland Corp",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10240",
+            "company": "Crestline Consulting",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10241",
+            "company": "Omni Consumer Products",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10242",
+            "company": "Raviga Capital Tech",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10243",
+            "company": "Belbury Group",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10244",
+            "company": "Altair Industries",
+            "product": "AnalyticsHub",
+            "priority": "P1",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10245",
+            "company": "Zymurgy Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10246",
+            "company": "Hadley Industries",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10247",
+            "company": "Pied Piper Inc",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10248",
+            "company": "Summit Solutions",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10249",
+            "company": "Initech",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10250",
+            "company": "Praxis Corp",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10251",
+            "company": "Horizon Tech",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10252",
+            "company": "Belbury Group",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10253",
+            "company": "Polaris Group",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10254",
+            "company": "Tyrell Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10255",
+            "company": "Oscorp Solutions",
+            "product": "AnalyticsHub",
+            "priority": "P1",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10256",
+            "company": "Horizon Tech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10257",
+            "company": "Bluth Company",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10258",
+            "company": "Stark Innovations",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10259",
+            "company": "Stratos Inc",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10260",
+            "company": "Nexus Data",
+            "product": "DataBridge Pro",
+            "priority": "P1",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10261",
+            "company": "Initech",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10262",
+            "company": "Summit Solutions",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10263",
+            "company": "Zymurgy Systems",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10264",
+            "company": "Wayne Enterprises",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10265",
+            "company": "Dunder Mifflin Tech",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10266",
+            "company": "Vertex Solutions",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10267",
+            "company": "Dharma Systems",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10268",
+            "company": "Rekall Industries",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10269",
+            "company": "Massive Dynamic",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10270",
+            "company": "Nexus Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10271",
+            "company": "Oscorp Solutions",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10272",
+            "company": "Solaris Data",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10273",
+            "company": "Weyland Corp",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10274",
+            "company": "Orion Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10275",
+            "company": "Oscorp Solutions",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10276",
+            "company": "Globex Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10277",
+            "company": "Vortex Technologies",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10278",
+            "company": "Vandelay Industries",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10279",
+            "company": "Cascade Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10280",
+            "company": "Bluth Company",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10281",
+            "company": "Horizon Tech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10282",
+            "company": "Soylent Corp",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10283",
+            "company": "Solaris Data",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10284",
+            "company": "Polaris Group",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10285",
+            "company": "Belbury Group",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10286",
+            "company": "Altair Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10287",
+            "company": "Prestige Worldwide",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10288",
+            "company": "Nexus Data",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10289",
+            "company": "Dunder Mifflin Tech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10290",
+            "company": "Vandelay Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10291",
+            "company": "Praxis Corp",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10292",
+            "company": "Weyland Corp",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10293",
+            "company": "Gavin Belson Co",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10294",
+            "company": "Globex Industries",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10295",
+            "company": "Bluth Company",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10296",
+            "company": "Aviato Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10297",
+            "company": "Tyrell Corp",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10298",
+            "company": "Acme Corp",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10299",
+            "company": "Gavin Belson Co",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10300",
+            "company": "Vandelay Industries",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10301",
+            "company": "Los Pollos Tech",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10302",
+            "company": "Belbury Group",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10303",
+            "company": "Summit Solutions",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10304",
+            "company": "Vandelay Industries",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10305",
+            "company": "Zymurgy Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10306",
+            "company": "Cyberdyne Systems",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10307",
+            "company": "Rekall Industries",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10308",
+            "company": "Stratos Inc",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10309",
+            "company": "Hooli Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10310",
+            "company": "Globex Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10311",
+            "company": "Belbury Group",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10312",
+            "company": "Zymurgy Systems",
+            "product": "WorkflowEngine",
+            "priority": "P1",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10313",
+            "company": "Cybertronics Ltd",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10314",
+            "company": "Polaris Group",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10315",
+            "company": "Dharma Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10316",
+            "company": "Summit Solutions",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10317",
+            "company": "Dharma Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10318",
+            "company": "Stratos Inc",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10319",
+            "company": "Hadley Industries",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10320",
+            "company": "Bluth Company",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10321",
+            "company": "Horizon Tech",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10322",
+            "company": "Initech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10323",
+            "company": "Raviga Capital Tech",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10324",
+            "company": "Nexus Data",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10325",
+            "company": "Wayne Enterprises",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10326",
+            "company": "Praxis Corp",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10327",
+            "company": "Stratos Inc",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10328",
+            "company": "Cyberdyne Systems",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10329",
+            "company": "Vehement Capital",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10330",
+            "company": "Pellucid Analytics",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10331",
+            "company": "Initech",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10332",
+            "company": "Crestline Consulting",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10333",
+            "company": "Stark Innovations",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10334",
+            "company": "Initech",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10335",
+            "company": "Globex Industries",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10336",
+            "company": "Rekall Industries",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10337",
+            "company": "Meridian Analytics",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10338",
+            "company": "Pinnacle Systems",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10339",
+            "company": "Vortex Technologies",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10340",
+            "company": "Bluth Company",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10341",
+            "company": "Initech",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10342",
+            "company": "Nakatomi Trading",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10343",
+            "company": "Hooli Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10344",
+            "company": "Pellucid Analytics",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10345",
+            "company": "Hooli Corp",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10346",
+            "company": "Belbury Group",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10347",
+            "company": "Prestige Worldwide",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10348",
+            "company": "Altair Industries",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10349",
+            "company": "Altair Industries",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10350",
+            "company": "Los Pollos Tech",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10351",
+            "company": "Oceanic Holdings",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10352",
+            "company": "Nakatomi Trading",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10353",
+            "company": "Globex Industries",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10354",
+            "company": "Endframe Analytics",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10355",
+            "company": "Initech",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10356",
+            "company": "Belbury Group",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10357",
+            "company": "Horizon Tech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10358",
+            "company": "Endframe Analytics",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10359",
+            "company": "Nakatomi Trading",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10360",
+            "company": "Belbury Group",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10361",
+            "company": "Initech",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10362",
+            "company": "Praxis Corp",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10363",
+            "company": "Crestline Consulting",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10364",
+            "company": "Dharma Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10365",
+            "company": "Wayne Enterprises",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10366",
+            "company": "Orion Systems",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10367",
+            "company": "Tyrell Corp",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10368",
+            "company": "Vehement Capital",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10369",
+            "company": "Dunder Mifflin Tech",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10370",
+            "company": "Acme Corp",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10371",
+            "company": "Cyberdyne Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10372",
+            "company": "Crestline Consulting",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10373",
+            "company": "Vertex Solutions",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10374",
+            "company": "Summit Solutions",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10375",
+            "company": "Nexus Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10376",
+            "company": "Aviato Systems",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10377",
+            "company": "Wayne Enterprises",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10378",
+            "company": "Nexus Data",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10379",
+            "company": "Soylent Corp",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10380",
+            "company": "Apex Dynamics",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10381",
+            "company": "Endframe Analytics",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10382",
+            "company": "Solaris Data",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10383",
+            "company": "Zymurgy Systems",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10384",
+            "company": "Oceanic Holdings",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10385",
+            "company": "Hooli Corp",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10386",
+            "company": "Vehement Capital",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10387",
+            "company": "Vandelay Industries",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10388",
+            "company": "Weyland Corp",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10389",
+            "company": "Meridian Analytics",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10390",
+            "company": "Hadley Industries",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10391",
+            "company": "Bluth Company",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10392",
+            "company": "Polaris Group",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10393",
+            "company": "Omni Consumer Products",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10394",
+            "company": "Endframe Analytics",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10395",
+            "company": "Rekall Industries",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10396",
+            "company": "Stratos Inc",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10397",
+            "company": "Praxis Corp",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10398",
+            "company": "Omni Consumer Products",
+            "product": "AnalyticsHub",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10399",
+            "company": "Dharma Systems",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10400",
+            "company": "Stark Innovations",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10401",
+            "company": "Horizon Tech",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10402",
+            "company": "Pinnacle Systems",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10403",
+            "company": "Crestline Consulting",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10404",
+            "company": "Aviato Systems",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10405",
+            "company": "Oceanic Holdings",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10406",
+            "company": "Rekall Industries",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10407",
+            "company": "Dharma Systems",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10408",
+            "company": "Hooli Corp",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10409",
+            "company": "Rekall Industries",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10410",
+            "company": "Acme Corp",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10411",
+            "company": "Nakatomi Trading",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10412",
+            "company": "Aviato Systems",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10413",
+            "company": "Raviga Capital Tech",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10414",
+            "company": "Prestige Worldwide",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10415",
+            "company": "Praxis Corp",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10416",
+            "company": "Solaris Data",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10417",
+            "company": "Apex Dynamics",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10418",
+            "company": "Los Pollos Tech",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10419",
+            "company": "Tyrell Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10420",
+            "company": "Pied Piper Inc",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10421",
+            "company": "Solaris Data",
+            "product": "WorkflowEngine",
+            "priority": "P1",
+            "category": "How-To",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10422",
+            "company": "Nakatomi Trading",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10423",
+            "company": "Nexus Data",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10424",
+            "company": "Vortex Technologies",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10425",
+            "company": "Cyberdyne Systems",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10426",
+            "company": "Umbrella Technologies",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10427",
+            "company": "Crestline Consulting",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10428",
+            "company": "Raviga Capital Tech",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10429",
+            "company": "Acme Corp",
+            "product": "CloudSync",
+            "priority": "P1",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10430",
+            "company": "Weyland Corp",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10431",
+            "company": "Dharma Systems",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10432",
+            "company": "Prestige Worldwide",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10433",
+            "company": "Globex Industries",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10434",
+            "company": "Soylent Corp",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10435",
+            "company": "Vortex Technologies",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10436",
+            "company": "Prestige Worldwide",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10437",
+            "company": "Polaris Group",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10438",
+            "company": "Apex Dynamics",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10439",
+            "company": "Polaris Group",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10440",
+            "company": "Hadley Industries",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10441",
+            "company": "Endframe Analytics",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10442",
+            "company": "Cascade Data",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10443",
+            "company": "Horizon Tech",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10444",
+            "company": "Gavin Belson Co",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10445",
+            "company": "Wayne Enterprises",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10446",
+            "company": "Initech",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10447",
+            "company": "Cybertronics Ltd",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10448",
+            "company": "Vehement Capital",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10449",
+            "company": "Weyland Corp",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10450",
+            "company": "Massive Dynamic",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10451",
+            "company": "Oceanic Holdings",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10452",
+            "company": "Apex Dynamics",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10453",
+            "company": "Vehement Capital",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10454",
+            "company": "Vortex Technologies",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10455",
+            "company": "Omni Consumer Products",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10456",
+            "company": "Nakatomi Trading",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10457",
+            "company": "Endframe Analytics",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10458",
+            "company": "Pied Piper Inc",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10459",
+            "company": "Polaris Group",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10460",
+            "company": "Vortex Technologies",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10461",
+            "company": "Polaris Group",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10462",
+            "company": "Raviga Capital Tech",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10463",
+            "company": "Cybertronics Ltd",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10464",
+            "company": "Weyland Corp",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Integration",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10465",
+            "company": "Dharma Systems",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10466",
+            "company": "Omni Consumer Products",
+            "product": "DataBridge Pro",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10467",
+            "company": "Wayne Enterprises",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10468",
+            "company": "Tyrell Corp",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10469",
+            "company": "Umbrella Technologies",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10470",
+            "company": "Belbury Group",
+            "product": "AnalyticsHub",
+            "priority": "P4",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10471",
+            "company": "Hooli Corp",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10472",
+            "company": "Pinnacle Systems",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10473",
+            "company": "Vortex Technologies",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10474",
+            "company": "Polaris Group",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10475",
+            "company": "Vehement Capital",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10476",
+            "company": "Solaris Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Bug",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10477",
+            "company": "Hooli Corp",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Integration",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10478",
+            "company": "Orion Systems",
+            "product": "DataBridge Pro",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10479",
+            "company": "Wayne Enterprises",
+            "product": "CloudSync",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10480",
+            "company": "Pinnacle Systems",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10481",
+            "company": "Horizon Tech",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "Performance",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10482",
+            "company": "Umbrella Technologies",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10483",
+            "company": "Meridian Analytics",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10484",
+            "company": "Acme Corp",
+            "product": "WorkflowEngine",
+            "priority": "P3",
+            "category": "Performance",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10485",
+            "company": "Prestige Worldwide",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10486",
+            "company": "Stratos Inc",
+            "product": "SecureVault",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10487",
+            "company": "Los Pollos Tech",
+            "product": "CloudSync",
+            "priority": "P1",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10488",
+            "company": "Omni Consumer Products",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10489",
+            "company": "Umbrella Technologies",
+            "product": "WorkflowEngine",
+            "priority": "P2",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10490",
+            "company": "Weyland Corp",
+            "product": "CloudSync",
+            "priority": "P2",
+            "category": "Feature Request",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10491",
+            "company": "Raviga Capital Tech",
+            "product": "WorkflowEngine",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10492",
+            "company": "Acme Corp",
+            "product": "DataBridge Pro",
+            "priority": "P2",
+            "category": "Billing",
+            "ticket_type": "Bug Report",
+            "recommended_team": "Engineering Team"
+        },
+        {
+            "ticket_id": "TKT-10493",
+            "company": "Rekall Industries",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Data Loss",
+            "ticket_type": "Feature Request",
+            "recommended_team": "Product Team"
+        },
+        {
+            "ticket_id": "TKT-10494",
+            "company": "Nexus Data",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Billing",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10495",
+            "company": "Orion Systems",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Bug",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10496",
+            "company": "Hadley Industries",
+            "product": "AnalyticsHub",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10497",
+            "company": "Crestline Consulting",
+            "product": "CloudSync",
+            "priority": "P4",
+            "category": "How-To",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10498",
+            "company": "Apex Dynamics",
+            "product": "SecureVault",
+            "priority": "P3",
+            "category": "Feature Request",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        },
+        {
+            "ticket_id": "TKT-10499",
+            "company": "Hooli Corp",
+            "product": "SecureVault",
+            "priority": "P4",
+            "category": "Onboarding",
+            "ticket_type": "General Support",
+            "recommended_team": "Support Team"
+        }
+    ],
+    "account_summary": [
+        {
+            "account_id": "ACC-3336",
+            "company": "Omni Consumer Products",
+            "tam": "Rohan Mehta",
+            "health_status": "At Risk",
+            "usage_trend": "Inactive",
+            "open_tickets": 7,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-3033",
+            "company": "Polaris Group",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Increasing",
+            "open_tickets": 11,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-7893",
+            "company": "Solaris Data",
+            "tam": "Yuki Tanaka",
+            "health_status": "New",
+            "usage_trend": "Increasing",
+            "open_tickets": 5,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-4654",
+            "company": "Initech",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Inactive",
+            "open_tickets": 1,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-4610",
+            "company": "Zymurgy Systems",
+            "tam": "Olivia Grant",
+            "health_status": "Healthy",
+            "usage_trend": "Increasing",
+            "open_tickets": 10,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-8113",
+            "company": "Vertex Solutions",
+            "tam": "Olivia Grant",
+            "health_status": "At Risk",
+            "usage_trend": "Declining",
+            "open_tickets": 1,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-1664",
+            "company": "Oscorp Solutions",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Increasing",
+            "open_tickets": 0,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-1785",
+            "company": "Cyberdyne Systems",
+            "tam": "Fatima Al-Rashid",
+            "health_status": "At Risk",
+            "usage_trend": "Stable",
+            "open_tickets": 0,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-1275",
+            "company": "Tyrell Corp",
+            "tam": "Rohan Mehta",
+            "health_status": "New",
+            "usage_trend": "Increasing",
+            "open_tickets": 9,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-2094",
+            "company": "Orion Systems",
+            "tam": "Rohan Mehta",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 5,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-3691",
+            "company": "Globex Industries",
+            "tam": "Olivia Grant",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 10,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-8331",
+            "company": "Altair Industries",
+            "tam": "Olivia Grant",
+            "health_status": "At Risk",
+            "usage_trend": "Inactive",
+            "open_tickets": 6,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-2774",
+            "company": "Dunder Mifflin Tech",
+            "tam": "Olivia Grant",
+            "health_status": "Healthy",
+            "usage_trend": "Stable",
+            "open_tickets": 9,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-4795",
+            "company": "Umbrella Technologies",
+            "tam": "Olivia Grant",
+            "health_status": "At Risk",
+            "usage_trend": "Increasing",
+            "open_tickets": 7,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-3353",
+            "company": "Horizon Tech",
+            "tam": "Fatima Al-Rashid",
+            "health_status": "New",
+            "usage_trend": "Increasing",
+            "open_tickets": 5,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-2191",
+            "company": "Vandelay Industries",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Increasing",
+            "open_tickets": 4,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-5108",
+            "company": "Endframe Analytics",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Inactive",
+            "open_tickets": 10,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-7397",
+            "company": "Gavin Belson Co",
+            "tam": "Yuki Tanaka",
+            "health_status": "At Risk",
+            "usage_trend": "Stable",
+            "open_tickets": 9,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-4213",
+            "company": "Soylent Corp",
+            "tam": "Rohan Mehta",
+            "health_status": "At Risk",
+            "usage_trend": "Inactive",
+            "open_tickets": 5,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-5396",
+            "company": "Cybertronics Ltd",
+            "tam": "Fatima Al-Rashid",
+            "health_status": "At Risk",
+            "usage_trend": "Stable",
+            "open_tickets": 10,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-9733",
+            "company": "Pied Piper Inc",
+            "tam": "Lucas Ferreira",
+            "health_status": "At Risk",
+            "usage_trend": "Increasing",
+            "open_tickets": 9,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-1256",
+            "company": "Apex Dynamics",
+            "tam": "Yuki Tanaka",
+            "health_status": "At Risk",
+            "usage_trend": "Increasing",
+            "open_tickets": 1,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-7463",
+            "company": "Rekall Industries",
+            "tam": "Rohan Mehta",
+            "health_status": "At Risk",
+            "usage_trend": "Inactive",
+            "open_tickets": 3,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-2427",
+            "company": "Pellucid Analytics",
+            "tam": "Yuki Tanaka",
+            "health_status": "At Risk",
+            "usage_trend": "Increasing",
+            "open_tickets": 0,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-8014",
+            "company": "Acme Corp",
+            "tam": "Fatima Al-Rashid",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 5,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-2944",
+            "company": "Pinnacle Systems",
+            "tam": "Olivia Grant",
+            "health_status": "Churning",
+            "usage_trend": "Declining",
+            "open_tickets": 3,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-7974",
+            "company": "Stark Innovations",
+            "tam": "Yuki Tanaka",
+            "health_status": "At Risk",
+            "usage_trend": "Inactive",
+            "open_tickets": 2,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-7042",
+            "company": "Hooli Corp",
+            "tam": "Olivia Grant",
+            "health_status": "Churning",
+            "usage_trend": "Declining",
+            "open_tickets": 9,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-8588",
+            "company": "Prestige Worldwide",
+            "tam": "Lucas Ferreira",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 7,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-2478",
+            "company": "Vehement Capital",
+            "tam": "Lucas Ferreira",
+            "health_status": "Healthy",
+            "usage_trend": "Stable",
+            "open_tickets": 10,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-4507",
+            "company": "Nakatomi Trading",
+            "tam": "Olivia Grant",
+            "health_status": "At Risk",
+            "usage_trend": "Stable",
+            "open_tickets": 2,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-5748",
+            "company": "Nexus Data",
+            "tam": "Yuki Tanaka",
+            "health_status": "New",
+            "usage_trend": "Increasing",
+            "open_tickets": 7,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-9634",
+            "company": "Cascade Data",
+            "tam": "Rohan Mehta",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 2,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-9010",
+            "company": "Wayne Enterprises",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Increasing",
+            "open_tickets": 0,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-6254",
+            "company": "Los Pollos Tech",
+            "tam": "Rohan Mehta",
+            "health_status": "Churning",
+            "usage_trend": "Inactive",
+            "open_tickets": 2,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-8702",
+            "company": "Vortex Technologies",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Stable",
+            "open_tickets": 11,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-2462",
+            "company": "Oceanic Holdings",
+            "tam": "Rohan Mehta",
+            "health_status": "At Risk",
+            "usage_trend": "Stable",
+            "open_tickets": 2,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-3930",
+            "company": "Praxis Corp",
+            "tam": "Olivia Grant",
+            "health_status": "At Risk",
+            "usage_trend": "Declining",
+            "open_tickets": 9,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-4516",
+            "company": "Belbury Group",
+            "tam": "Rohan Mehta",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 5,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-1881",
+            "company": "Massive Dynamic",
+            "tam": "Fatima Al-Rashid",
+            "health_status": "At Risk",
+            "usage_trend": "Inactive",
+            "open_tickets": 11,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-6233",
+            "company": "Meridian Analytics",
+            "tam": "Olivia Grant",
+            "health_status": "Healthy",
+            "usage_trend": "Inactive",
+            "open_tickets": 6,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-6702",
+            "company": "Weyland Corp",
+            "tam": "Rohan Mehta",
+            "health_status": "Healthy",
+            "usage_trend": "Increasing",
+            "open_tickets": 8,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-5524",
+            "company": "Aviato Systems",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Increasing",
+            "open_tickets": 7,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-8421",
+            "company": "Dharma Systems",
+            "tam": "Fatima Al-Rashid",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 5,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-8128",
+            "company": "Raviga Capital Tech",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Declining",
+            "open_tickets": 0,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-2293",
+            "company": "Bluth Company",
+            "tam": "Olivia Grant",
+            "health_status": "New",
+            "usage_trend": "Increasing",
+            "open_tickets": 6,
+            "recommended_action": "Monitor account"
+        },
+        {
+            "account_id": "ACC-8956",
+            "company": "Hadley Industries",
+            "tam": "Yuki Tanaka",
+            "health_status": "At Risk",
+            "usage_trend": "Increasing",
+            "open_tickets": 11,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-9670",
+            "company": "Stratos Inc",
+            "tam": "Lucas Ferreira",
+            "health_status": "At Risk",
+            "usage_trend": "Stable",
+            "open_tickets": 6,
+            "recommended_action": "Immediate TAM outreach required"
+        },
+        {
+            "account_id": "ACC-8158",
+            "company": "Summit Solutions",
+            "tam": "Yuki Tanaka",
+            "health_status": "Healthy",
+            "usage_trend": "Inactive",
+            "open_tickets": 2,
+            "recommended_action": "Maintain engagement"
+        },
+        {
+            "account_id": "ACC-1899",
+            "company": "Crestline Consulting",
+            "tam": "Rohan Mehta",
+            "health_status": "At Risk",
+            "usage_trend": "Increasing",
+            "open_tickets": 8,
+            "recommended_action": "Immediate TAM outreach required"
+        }
+    ]
+}
